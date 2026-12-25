@@ -1,0 +1,77 @@
+{
+  "source": "run_5k",
+  "built_on": "2026-12-26",
+  "rows": 9795,
+  "benign": 4901,
+  "pathogenic": 4894,
+  "distinct_nearest_genes": 3160,
+  "dropped_incomplete_by_feature": {
+    "center_mask_atac": 0,
+    "H3K4me3": 0,
+    "H3K27ac": 0,
+    "gene_lfc": 186,
+    "splice": 65
+  },
+  "inputs": {
+    "hpc_run/alphagenome_ctl_results_part1.json": {
+      "bytes": 286769,
+      "sha256_16": "cd56c51113128dd3"
+    },
+    "hpc_run/alphagenome_ctl_results_part2.json": {
+      "bytes": 286089,
+      "sha256_16": "e6ce9f844afc4f47"
+    },
+    "hpc_run/alphagenome_ctl_results_part3.json": {
+      "bytes": 286882,
+      "sha256_16": "204979ac485c8aed"
+    },
+    "hpc_run/alphagenome_ctl_results_part4.json": {
+      "bytes": 286973,
+      "sha256_16": "51064c00335de6d5"
+    },
+    "hpc_run/alphagenome_ctl_results_part5.json": {
+      "bytes": 286823,
+      "sha256_16": "1cdfd2734aa6ebe8"
+    },
+    "hpc_run/alphagenome_ctl_results_part6.json": {
+      "bytes": 286435,
+      "sha256_16": "0324bbc11092da88"
+    },
+    "hpc_run/alphagenome_ctl_results_part7.json": {
+      "bytes": 286665,
+      "sha256_16": "250196ab077f2441"
+    },
+    "hpc_run/alphagenome_ctl_results_part8.json": {
+      "bytes": 286837,
+      "sha256_16": "0e0a1c04a88da6f0"
+    },
+    "hpc_run/alphagenome_ctl_results_part9.json": {
+      "bytes": 284488,
+      "sha256_16": "93b779d46d1358ee"
+    },
+    "hpc_run/alphagenome_ctl_results_part10.json": {
+      "bytes": 287247,
+      "sha256_16": "d688009980e4f93d"
+    },
+    "hpc_run/alphagenome_pos_results_part1.json": {
+      "bytes": 602126,
+      "sha256_16": "57bbf06029470ed4"
+    },
+    "hpc_run/alphagenome_pos_results_part2.json": {
+      "bytes": 583356,
+      "sha256_16": "1f823bfbede770b6"
+    },
+    "hpc_run/alphagenome_pos_results_part3.json": {
+      "bytes": 615792,
+      "sha256_16": "6ffbb890addffcd0"
+    },
+    "hpc_run/alphagenome_pos_results_part4.json": {
+      "bytes": 580864,
+      "sha256_16": "06450f244ed6966b"
+    },
+    "hpc_run/alphagenome_pos_results_part5.json": {
+      "bytes": 590624,
+      "sha256_16": "b854fa88b64186a6"
+    }
+  }
+}

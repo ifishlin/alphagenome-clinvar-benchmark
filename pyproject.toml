@@ -1,0 +1,36 @@
+[project]
+name = "agpatho"
+version = "2.0.0"
+description = "Variant pathogenicity classification from AlphaGenome-derived features"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Yu-Yu Lin" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "matplotlib>=3.8",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    # scipy >= 1.16 passes an option older scikit-learn builds do not recognise.
+    # Harmless, and unrelated to anything under test.
+    "ignore:Unknown solver options:UserWarning",
+    "ignore::scipy.optimize.OptimizeWarning",
+]

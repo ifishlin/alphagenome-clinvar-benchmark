@@ -1,0 +1,25 @@
+{
+  "source": "run_1k",
+  "built_on": "2026-12-26",
+  "rows": 1965,
+  "benign": 979,
+  "pathogenic": 986,
+  "distinct_nearest_genes": 1186,
+  "dropped_incomplete_by_feature": {
+    "center_mask_atac": 0,
+    "H3K4me3": 0,
+    "H3K27ac": 0,
+    "gene_lfc": 31,
+    "splice": 11
+  },
+  "inputs": {
+    "json2/alphagenome_ctl_results.json": {
+      "bytes": 573865,
+      "sha256_16": "0ef01fdc35381e06"
+    },
+    "json2/alphagenome_pos_results.json": {
+      "bytes": 603135,
+      "sha256_16": "d04fde2fca5d9718"
+    }
+  }
+}
